@@ -1,0 +1,23 @@
+app:
+  name: "PDFIngestionRAG"
+  log_level: "INFO"
+
+input:
+  source_path: "/path/to/pdf/folder" # Override via CLI or here
+
+embedding:
+  model_name: "sentence-transformers/all-MiniLM-L6-v2" # Can be switched to other HF models
+  batch_size: 32
+  device: "cpu" # 'cuda' if GPU available on executors
+
+database:
+  host: "localhost"
+  port: 5432
+  user: "postgres"
+  password: "password"
+  dbname: "vectordb"
+  table_name: "pdf_embeddings"
+
+processing:
+  chunk_size: 1000
+  chunk_overlap: 200

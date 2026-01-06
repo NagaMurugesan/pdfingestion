@@ -1,0 +1,10 @@
+Can you develop a apache spark job that reads 100,000 PDF files and chunks it and store in a vector database?. The is data will be used for RAG application 
+to answer questions from users.  Use postgresql as vector database and use better embedding model to generate embeddings.
+
+The job should run parallelly and should be able to handle 100,000 PDF files. The job should load the data quickly.
+Make the embedding model as configurable.
+
+The job should handle the incremental data loading.  If a PDF file changes then it should replace only that file in the vector database. 
+Store the file name as well in the vector database.
+
+

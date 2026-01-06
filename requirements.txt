@@ -1,0 +1,9 @@
+pyspark==3.5.0
+sentence-transformers==2.2.2
+torch==2.1.2
+pypdf==3.17.4
+psycopg2-binary==2.9.9
+pgvector==0.2.4
+pyyaml==6.0.1
+numpy==1.26.3
+pandas==2.1.4
